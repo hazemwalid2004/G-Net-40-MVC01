@@ -12,8 +12,8 @@ using WebApplication1.Dbcontext;
 namespace WebApplication1.Migrations
 {
     [DbContext(typeof(GYMDbContext))]
-    [Migration("20260514091330_AddPlanTable")]
-    partial class AddPlanTable
+    [Migration("20260514122939_tablePlans")]
+    partial class tablePlans
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -46,8 +46,8 @@ namespace WebApplication1.Migrations
                     b.Property<int>("DurationDays")
                         .HasColumnType("int");
 
-                    b.Property<DateTime>("IsActive")
-                        .HasColumnType("datetime2");
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("bit");
 
                     b.Property<string>("Name")
                         .IsRequired()
